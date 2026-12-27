@@ -10,9 +10,9 @@ Bài tập lớn học phần Lập trình khoa học dữ liệu (AIS1401), Tr�
 
 | File | Nội dung |
 |---|---|
-| `BanHang_DonGian.ipynb` | Code phân tích và kết quả |
-| `BaoCao_BanHang.pdf` | Báo cáo |
-| `Slide_BanHang.pptx` | Slide thuyết trình |
+| `PhanTichBanHang.ipynb` | Code phân tích và kết quả |
+| `BaoCao_PhanTichBanHang.pdf` | Báo cáo |
+| `Slide_PhanTichBanHang.pptx` | Slide thuyết trình |
 | `superstore.csv` | Dữ liệu |
 
 ## Dữ liệu
@@ -22,7 +22,7 @@ Nguồn: [github.com/leonism/sample-superstore](https://github.com/leonism/sampl
 
 ## Cách chạy
 
-Mở `BanHang_DonGian.ipynb` bằng Google Colab rồi chọn **Runtime → Run all**. Notebook tự tải dữ liệu nên cần có mạng.
+Mở `PhanTichBanHang.ipynb` bằng Google Colab rồi chọn **Runtime → Run all**. Notebook tự tải dữ liệu nên cần có mạng.
 
 Nếu chạy trên máy, cài thư viện trước:
 
